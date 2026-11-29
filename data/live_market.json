@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-11-29T09:47:50.561979+09:00",
-  "updatedLabel": "2026년 11월 29일 9:47 기준",
+  "updatedAt": "2026-11-29T17:38:38.546245+09:00",
+  "updatedLabel": "2026년 11월 29일 17:38 기준",
   "usdKrw": 1333.9,
   "marketIndices": [
     {
@@ -444,7 +444,7 @@
       "ticker": "2222.SR",
       "country": "SA",
       "marketCapB": 1701.74,
-      "changePct": 0.61,
+      "changePct": 0.08,
       "sector": "에너지·석유화학"
     },
     {
@@ -584,7 +584,7 @@
       "ticker": "XOM",
       "country": "US",
       "marketCapB": 653.41,
-      "changePct": 1.33,
+      "changePct": 1.39,
       "sector": "에너지·석유가스"
     },
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 2.66,
-      "marketCapB": 10542.0
+      "marketCapB": 10822.4
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.08,
-      "marketCapB": 7750.3
+      "marketCapB": 7834.0
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 1.99,
-      "marketCapB": 5758.4
+      "marketCapB": 5873.0
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.99,
-      "marketCapB": 6276.7
+      "marketCapB": 6401.6
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.24,
-      "marketCapB": 6632.3
+      "marketCapB": 6648.2
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.32,
-      "marketCapB": 4024.7
+      "marketCapB": 4077.8
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.22,
-      "marketCapB": 4303.5
+      "marketCapB": 4313.0
     },
     {
       "id": "energy",
@@ -1051,7 +1051,7 @@
           "id": "exxon",
           "ticker": "XOM",
           "marketCapB": 653.41,
-          "changePct": 1.33
+          "changePct": 1.39
         },
         {
           "id": "chevron",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.4,
-      "marketCapB": 2224.1
+      "marketCapB": 2255.2
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.07,
-      "marketCapB": 1539.5
+      "marketCapB": 1540.6
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.54,
-      "marketCapB": 1405.1
+      "marketCapB": 1412.7
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 1.66,
-      "marketCapB": 1242.4
+      "marketCapB": 1263.0
     }
   ],
   "kospi200Sectors": [
@@ -1403,7 +1403,7 @@
       "history": [
         {
           "label": "26.05 말",
-          "val": 4499
+          "val": 4593
         },
         {
           "label": "26.06 중",
@@ -1411,15 +1411,15 @@
         },
         {
           "label": "26.06 말",
-          "val": 4039
+          "val": 4038
         },
         {
           "label": "26.07 중",
-          "val": 4052
+          "val": 3992
         },
         {
           "label": "26.07 말",
-          "val": 4036
+          "val": 4100
         },
         {
           "label": "26.08 중",
@@ -1431,7 +1431,7 @@
         },
         {
           "label": "26.09 중",
-          "val": 4352
+          "val": 4333
         },
         {
           "label": "26.09 말",
@@ -1447,11 +1447,11 @@
         },
         {
           "label": "26.11 중",
-          "val": 4000
+          "val": 3885
         },
         {
           "label": "26.11 현재",
-          "val": 3640
+          "val": 3668
         }
       ]
     },
@@ -1460,7 +1460,7 @@
       "history": [
         {
           "label": "26.05 말",
-          "val": 6.4
+          "val": 6.36
         },
         {
           "label": "26.06 중",
@@ -1468,15 +1468,15 @@
         },
         {
           "label": "26.06 말",
-          "val": 6.1
+          "val": 6.19
         },
         {
           "label": "26.07 중",
-          "val": 6.29
+          "val": 6.3
         },
         {
           "label": "26.07 말",
-          "val": 6.27
+          "val": 6.44
         },
         {
           "label": "26.08 중",
@@ -1488,7 +1488,7 @@
         },
         {
           "label": "26.09 중",
-          "val": 6.33
+          "val": 6.37
         },
         {
           "label": "26.09 말",
@@ -1504,11 +1504,11 @@
         },
         {
           "label": "26.11 중",
-          "val": 6.27
+          "val": 6.18
         },
         {
           "label": "26.11 현재",
-          "val": 5.52
+          "val": 5.6
         }
       ]
     },
@@ -1517,7 +1517,7 @@
       "history": [
         {
           "label": "26.05 말",
-          "val": 88.9
+          "val": 87.36
         },
         {
           "label": "26.06 중",
@@ -1525,15 +1525,15 @@
         },
         {
           "label": "26.06 말",
-          "val": 70.75
+          "val": 69.5
         },
         {
           "label": "26.07 중",
-          "val": 79.6
+          "val": 78.95
         },
         {
           "label": "26.07 말",
-          "val": 84.46
+          "val": 83.59
         },
         {
           "label": "26.08 중",
@@ -1545,7 +1545,7 @@
         },
         {
           "label": "26.09 중",
-          "val": 101.39
+          "val": 105.83
         },
         {
           "label": "26.09 말",
@@ -1561,7 +1561,7 @@
         },
         {
           "label": "26.11 중",
-          "val": 86.53
+          "val": 88.74
         },
         {
           "label": "26.11 현재",
@@ -1582,7 +1582,7 @@
         },
         {
           "label": "26.06 말",
-          "val": 59532
+          "val": 60138
         },
         {
           "label": "26.07 중",
@@ -1594,7 +1594,7 @@
         },
         {
           "label": "26.08 중",
-          "val": 63402
+          "val": 62976
         },
         {
           "label": "26.08 말",
@@ -1606,23 +1606,23 @@
         },
         {
           "label": "26.09 말",
-          "val": 83503
+          "val": 83622
         },
         {
           "label": "26.10 중",
-          "val": 83095
+          "val": 81562
         },
         {
           "label": "26.10 말",
-          "val": 81268
+          "val": 77775
         },
         {
           "label": "26.11 중",
-          "val": 68249
+          "val": 64128
         },
         {
           "label": "26.11 현재",
-          "val": 59151
+          "val": 58682
         }
       ]
     }
@@ -1631,94 +1631,14 @@
     {
       "id": "fx_rate",
       "usDisplay": "104.0pt",
-      "usNum": 104.01,
-      "usChange": "▲ 0.19%",
+      "usNum": 104.03,
+      "usChange": "▲ 0.22%",
       "usDir": "up",
       "krDisplay": "1,333.9원",
       "krNum": 1333.9,
       "krChange": "▼ 9.6원",
       "krDir": "down",
       "gapText": "원/달러 1,333.9원 · DXY 104.0pt"
-    },
-    {
-      "id": "policy_rate",
-      "krDisplay": "3.25%",
-      "krNum": 3.25,
-      "krPeriod": "금통위 기준금리",
-      "krChange": "▲ 0.25%p",
-      "krDir": "up"
-    },
-    {
-      "id": "bond_2y",
-      "krDisplay": "3.72%",
-      "krNum": 3.72,
-      "krChange": "▲ 5bp",
-      "krDir": "up",
-      "krPeriod": "국고채 2년 (11.27)"
-    },
-    {
-      "id": "bond_10y",
-      "krDisplay": "3.83%",
-      "krNum": 3.83,
-      "krChange": "▲ 4bp",
-      "krDir": "up",
-      "krPeriod": "국고채 10년 (11.27)"
-    },
-    {
-      "id": "yield_spread",
-      "krDisplay": "+11bp",
-      "krNum": 0.11,
-      "krPeriod": "정상 우상향 구간",
-      "krChange": "▼ 1bp",
-      "krDir": "down"
-    },
-    {
-      "id": "cpi",
-      "krDisplay": "2.8%",
-      "krNum": 2.8,
-      "krChange": "▼ 0.1%p",
-      "krDir": "down",
-      "krPeriod": "2026.10월 전년동월비"
-    },
-    {
-      "id": "core_cpi",
-      "krDisplay": "2.8%",
-      "krNum": 2.8,
-      "krChange": "보합 (0.0%p)",
-      "krDir": "flat",
-      "krPeriod": "2026.10월 농산물·석유류 제외"
-    },
-    {
-      "id": "ppi",
-      "krDisplay": "7.2%",
-      "krNum": 7.2,
-      "krChange": "▼ 0.4%p",
-      "krDir": "down",
-      "krPeriod": "2026.10월 전년동월비"
-    },
-    {
-      "id": "unemployment",
-      "krDisplay": "2.5%",
-      "krNum": 2.5,
-      "krChange": "▼ 0.1%p",
-      "krDir": "down",
-      "krPeriod": "2026.10월 계절조정"
-    },
-    {
-      "id": "employment_rate",
-      "krDisplay": "62.8%",
-      "krNum": 62.8,
-      "krChange": "▼ 0.1%p",
-      "krDir": "down",
-      "krPeriod": "2026.10월 15세 이상 (계절조정)"
-    },
-    {
-      "id": "real_gdp",
-      "krDisplay": "1.0%",
-      "krNum": 1.0,
-      "krChange": "▲ 0.4%p",
-      "krDir": "up",
-      "krPeriod": "2026년 3분기 전기비 (연율환산 4.1%)"
     }
   ]
 }
