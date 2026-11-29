@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-11-29T04:07:35.345326+09:00",
-  "updatedLabel": "2026년 11월 29일 4:07 기준",
+  "updatedAt": "2026-11-29T09:47:50.561979+09:00",
+  "updatedLabel": "2026년 11월 29일 9:47 기준",
   "usdKrw": 1333.9,
   "marketIndices": [
     {
@@ -584,7 +584,7 @@
       "ticker": "XOM",
       "country": "US",
       "marketCapB": 653.41,
-      "changePct": 1.39,
+      "changePct": 1.33,
       "sector": "에너지·석유가스"
     },
     {
@@ -628,16 +628,6 @@
       "sector": "반도체 노광장비"
     },
     {
-      "id": "ccb",
-      "name": "CCB",
-      "koName": "중국건설은행",
-      "ticker": "601939.SS",
-      "country": "CN",
-      "marketCapB": 486.66,
-      "changePct": -1.97,
-      "sector": "국유 상업은행"
-    },
-    {
       "id": "costco",
       "name": "Costco",
       "koName": "코스트코",
@@ -648,12 +638,22 @@
       "sector": "회원제 창고형 유통"
     },
     {
+      "id": "ccb",
+      "name": "CCB",
+      "koName": "중국건설은행",
+      "ticker": "601939.SS",
+      "country": "CN",
+      "marketCapB": 486.36,
+      "changePct": -1.97,
+      "sector": "국유 상업은행"
+    },
+    {
       "id": "icbc",
       "name": "ICBC",
       "koName": "중국공상은행",
       "ticker": "601398.SS",
       "country": "CN",
-      "marketCapB": 486.18,
+      "marketCapB": 485.89,
       "changePct": -0.98,
       "sector": "국유 상업은행"
     },
@@ -693,7 +693,7 @@
       "koName": "중국농업은행",
       "ticker": "601288.SS",
       "country": "CN",
-      "marketCapB": 412.37,
+      "marketCapB": 412.12,
       "changePct": -1.5,
       "sector": "국유 상업은행"
     },
@@ -703,7 +703,7 @@
       "koName": "텐센트",
       "ticker": "0700.HK",
       "country": "CN",
-      "marketCapB": 404.86,
+      "marketCapB": 404.87,
       "changePct": 3.23,
       "sector": "게임·메신저·AI 클라우드"
     },
@@ -733,7 +733,7 @@
       "koName": "창신메모리(CXMT)",
       "ticker": "688825.SS",
       "country": "CN",
-      "marketCapB": 375.8,
+      "marketCapB": 375.57,
       "changePct": 13.95,
       "sector": "DRAM 메모리 반도체"
     },
@@ -753,7 +753,7 @@
       "koName": "중국은행",
       "ticker": "601988.SS",
       "country": "CN",
-      "marketCapB": 354.05,
+      "marketCapB": 353.83,
       "changePct": -2.01,
       "sector": "국유 외환·상업은행"
     },
@@ -773,7 +773,7 @@
       "koName": "페트로차이나",
       "ticker": "601857.SS",
       "country": "CN",
-      "marketCapB": 343.22,
+      "marketCapB": 343.01,
       "changePct": -1.34,
       "sector": "천연가스·석유 에너지"
     },
@@ -783,7 +783,7 @@
       "koName": "차이나모바일",
       "ticker": "600941.SS",
       "country": "CN",
-      "marketCapB": 342.89,
+      "marketCapB": 342.68,
       "changePct": -3.18,
       "sector": "통신·클라우드 인프라"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 2.66,
-      "marketCapB": 10268.8
+      "marketCapB": 10542.0
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.08,
-      "marketCapB": 7667.5
+      "marketCapB": 7750.3
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 1.99,
-      "marketCapB": 5646.0
+      "marketCapB": 5758.4
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.99,
-      "marketCapB": 6154.2
+      "marketCapB": 6276.7
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.24,
-      "marketCapB": 6616.4
+      "marketCapB": 6632.3
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.32,
-      "marketCapB": 3972.3
+      "marketCapB": 4024.7
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.22,
-      "marketCapB": 4294.1
+      "marketCapB": 4303.5
     },
     {
       "id": "energy",
@@ -1051,7 +1051,7 @@
           "id": "exxon",
           "ticker": "XOM",
           "marketCapB": 653.41,
-          "changePct": 1.39
+          "changePct": 1.33
         },
         {
           "id": "chevron",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.4,
-      "marketCapB": 2193.4
+      "marketCapB": 2224.1
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.07,
-      "marketCapB": 1538.4
+      "marketCapB": 1539.5
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.54,
-      "marketCapB": 1397.6
+      "marketCapB": 1405.1
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 1.66,
-      "marketCapB": 1222.1
+      "marketCapB": 1242.4
     }
   ],
   "kospi200Sectors": [
@@ -1574,11 +1574,11 @@
       "history": [
         {
           "label": "26.05 말",
-          "val": 73537
+          "val": 73373
         },
         {
           "label": "26.06 중",
-          "val": 63543
+          "val": 64421
         },
         {
           "label": "26.06 말",
@@ -1586,11 +1586,11 @@
         },
         {
           "label": "26.07 중",
-          "val": 62239
+          "val": 64956
         },
         {
           "label": "26.07 말",
-          "val": 63871
+          "val": 63908
         },
         {
           "label": "26.08 중",
@@ -1598,11 +1598,11 @@
         },
         {
           "label": "26.08 말",
-          "val": 77830
+          "val": 78246
         },
         {
           "label": "26.09 중",
-          "val": 77270
+          "val": 76838
         },
         {
           "label": "26.09 말",
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.11 현재",
-          "val": 59314
+          "val": 59151
         }
       ]
     }
