@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-05T23:12:50.734374+09:00",
-  "updatedLabel": "2026년 12월 5일 23:12 기준",
+  "updatedAt": "2026-12-06T06:59:30.005053+09:00",
+  "updatedLabel": "2026년 12월 6일 6:59 기준",
   "usdKrw": 1322.7,
   "marketIndices": [
     {
@@ -424,7 +424,7 @@
       "ticker": "TSM",
       "country": "TW",
       "marketCapB": 1858.88,
-      "changePct": -4.93,
+      "changePct": -4.91,
       "sector": "파운드리 반도체"
     },
     {
@@ -514,7 +514,7 @@
       "ticker": "WMT",
       "country": "US",
       "marketCapB": 1003.75,
-      "changePct": 0.68,
+      "changePct": 0.71,
       "sector": "필수소비재·유통"
     },
     {
@@ -684,7 +684,7 @@
       "ticker": "CVX",
       "country": "US",
       "marketCapB": 414.27,
-      "changePct": 0.02,
+      "changePct": -0.01,
       "sector": "종합 에너지"
     },
     {
@@ -704,7 +704,7 @@
       "ticker": "PG",
       "country": "US",
       "marketCapB": 407.65,
-      "changePct": 0.45,
+      "changePct": 0.54,
       "sector": "생활용품·필수소비재"
     },
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": -3.71,
-      "marketCapB": 10811.1
+      "marketCapB": 10410.0
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": -0.28,
-      "marketCapB": 7829.2
+      "marketCapB": 7807.3
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": -0.25,
-      "marketCapB": 6222.8
+      "marketCapB": 6207.2
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": -0.55,
-      "marketCapB": 6872.6
+      "marketCapB": 6834.8
     },
     {
       "id": "healthcare",
@@ -991,8 +991,8 @@
           "changePct": 1.54
         }
       ],
-      "changePct": 1.55,
-      "marketCapB": 6924.4
+      "changePct": 1.57,
+      "marketCapB": 7033.1
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": -0.96,
-      "marketCapB": 4221.4
+      "marketCapB": 4180.9
     },
     {
       "id": "consumer_staples",
@@ -1026,7 +1026,7 @@
           "id": "walmart",
           "ticker": "WMT",
           "marketCapB": 1003.75,
-          "changePct": 0.68
+          "changePct": 0.71
         },
         {
           "id": "costco",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 1.2,
-      "marketCapB": 4439.5
+      "marketCapB": 4492.8
     },
     {
       "id": "energy",
@@ -1057,7 +1057,7 @@
           "id": "chevron",
           "ticker": "CVX",
           "marketCapB": 414.27,
-          "changePct": 0.02
+          "changePct": -0.01
         },
         {
           "id": "conocophillips",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 0.11,
-      "marketCapB": 2371.2
+      "marketCapB": 2373.8
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": -0.09,
-      "marketCapB": 1543.9
+      "marketCapB": 1542.5
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 1.07,
-      "marketCapB": 1461.4
+      "marketCapB": 1477.0
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.75,
-      "marketCapB": 1360.2
+      "marketCapB": 1370.4
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 43036
+          "val": 43621
         }
       ]
     }
