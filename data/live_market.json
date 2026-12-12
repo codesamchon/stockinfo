@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-12T10:25:09.447026+09:00",
-  "updatedLabel": "2026년 12월 12일 10:25 기준",
-  "usdKrw": 1325.91,
+  "updatedAt": "2026-12-13T01:02:26.029912+09:00",
+  "updatedLabel": "2026년 12월 13일 1:02 기준",
+  "usdKrw": 1323.7,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -208,8 +208,8 @@
           "val": 6755.75
         },
         {
-          "label": "26.08 초",
-          "val": 6299.66
+          "label": "26.08 중",
+          "val": 6345.53
         },
         {
           "label": "26.08 말",
@@ -221,7 +221,7 @@
         },
         {
           "label": "26.09 말",
-          "val": 7080.92
+          "val": 6889.74
         },
         {
           "label": "26.10 중",
@@ -229,15 +229,15 @@
         },
         {
           "label": "26.10 말",
-          "val": 6012.44
+          "val": 5937.66
         },
         {
           "label": "26.11 중",
-          "val": 5375.36
+          "val": 5342.73
         },
         {
           "label": "26.11 말",
-          "val": 4711.21
+          "val": 4915.68
         },
         {
           "label": "26.12 현재",
@@ -268,8 +268,8 @@
           "val": 764.86
         },
         {
-          "label": "26.08 초",
-          "val": 854.47
+          "label": "26.08 중",
+          "val": 857.84
         },
         {
           "label": "26.08 말",
@@ -281,7 +281,7 @@
         },
         {
           "label": "26.09 말",
-          "val": 844.48
+          "val": 846.58
         },
         {
           "label": "26.10 중",
@@ -289,15 +289,15 @@
         },
         {
           "label": "26.10 말",
-          "val": 771.28
+          "val": 753.23
         },
         {
           "label": "26.11 중",
-          "val": 705.1
+          "val": 696.53
         },
         {
           "label": "26.11 말",
-          "val": 655.71
+          "val": 708.99
         },
         {
           "label": "26.12 현재",
@@ -553,7 +553,7 @@
       "koName": "삼성전자",
       "ticker": "005930.KS",
       "country": "KR",
-      "marketCapB": 791.46,
+      "marketCapB": 792.78,
       "changePct": -3.96,
       "sector": "메모리·종합반도체·모바일"
     },
@@ -573,7 +573,7 @@
       "koName": "SK하이닉스",
       "ticker": "000660.KS",
       "country": "KR",
-      "marketCapB": 636.48,
+      "marketCapB": 637.54,
       "changePct": -5.84,
       "sector": "AI HBM 메모리 반도체"
     },
@@ -653,7 +653,7 @@
       "koName": "코스트코",
       "ticker": "COST",
       "country": "US",
-      "marketCapB": 465.51,
+      "marketCapB": 465.49,
       "changePct": -1.79,
       "sector": "회원제 창고형 유통"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 8749.8
+      "marketCapB": 8911.7
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": -0.79,
-      "marketCapB": 7315.5
+      "marketCapB": 7257.7
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 1.06,
-      "marketCapB": 5625.3
+      "marketCapB": 5684.9
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.77,
-      "marketCapB": 7309.5
+      "marketCapB": 7438.9
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.04,
-      "marketCapB": 7127.1
+      "marketCapB": 7124.2
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.83,
-      "marketCapB": 3762.7
+      "marketCapB": 3793.9
     },
     {
       "id": "consumer_staples",
@@ -1031,7 +1031,7 @@
         {
           "id": "costco",
           "ticker": "COST",
-          "marketCapB": 465.51,
+          "marketCapB": 465.49,
           "changePct": -1.79
         },
         {
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": -0.69,
-      "marketCapB": 4496.3
+      "marketCapB": 4465.3
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": -4.82,
-      "marketCapB": 2197.9
+      "marketCapB": 2092.0
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": -2.63,
-      "marketCapB": 1436.3
+      "marketCapB": 1398.5
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.44,
-      "marketCapB": 1504.7
+      "marketCapB": 1511.3
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.22,
-      "marketCapB": 1288.5
+      "marketCapB": 1291.3
     }
   ],
   "kospi200Sectors": [
@@ -1403,7 +1403,7 @@
       "history": [
         {
           "label": "26.06 중",
-          "val": 4114
+          "val": 4239
         },
         {
           "label": "26.06 말",
@@ -1411,15 +1411,15 @@
         },
         {
           "label": "26.07 중",
-          "val": 4070
+          "val": 4052
         },
         {
           "label": "26.07 말",
-          "val": 4036
+          "val": 4100
         },
         {
           "label": "26.08 중",
-          "val": 4468
+          "val": 4420
         },
         {
           "label": "26.08 말",
@@ -1431,7 +1431,7 @@
         },
         {
           "label": "26.09 말",
-          "val": 4168
+          "val": 4180
         },
         {
           "label": "26.10 중",
@@ -1447,11 +1447,11 @@
         },
         {
           "label": "26.11 말",
-          "val": 3536
+          "val": 3640
         },
         {
           "label": "26.12 현재",
-          "val": 3753
+          "val": 3744
         }
       ]
     },
@@ -1460,7 +1460,7 @@
       "history": [
         {
           "label": "26.06 중",
-          "val": 6.26
+          "val": 6.43
         },
         {
           "label": "26.06 말",
@@ -1468,15 +1468,15 @@
         },
         {
           "label": "26.07 중",
-          "val": 6.33
+          "val": 6.29
         },
         {
           "label": "26.07 말",
-          "val": 6.27
+          "val": 6.44
         },
         {
           "label": "26.08 중",
-          "val": 6.6
+          "val": 6.59
         },
         {
           "label": "26.08 말",
@@ -1488,7 +1488,7 @@
         },
         {
           "label": "26.09 말",
-          "val": 6.57
+          "val": 6.54
         },
         {
           "label": "26.10 중",
@@ -1504,11 +1504,11 @@
         },
         {
           "label": "26.11 말",
-          "val": 5.33
+          "val": 5.52
         },
         {
           "label": "26.12 현재",
-          "val": 5.49
+          "val": 5.39
         }
       ]
     },
@@ -1517,7 +1517,7 @@
       "history": [
         {
           "label": "26.06 중",
-          "val": 87.71
+          "val": 84.88
         },
         {
           "label": "26.06 말",
@@ -1525,15 +1525,15 @@
         },
         {
           "label": "26.07 중",
-          "val": 79.34
+          "val": 79.6
         },
         {
           "label": "26.07 말",
-          "val": 84.46
+          "val": 83.59
         },
         {
           "label": "26.08 중",
-          "val": 83.27
+          "val": 81.25
         },
         {
           "label": "26.08 말",
@@ -1545,7 +1545,7 @@
         },
         {
           "label": "26.09 말",
-          "val": 92.6
+          "val": 89.38
         },
         {
           "label": "26.10 중",
@@ -1561,11 +1561,11 @@
         },
         {
           "label": "26.11 말",
-          "val": 83.68
+          "val": 83.08
         },
         {
           "label": "26.12 현재",
-          "val": 76.95
+          "val": 77.2
         }
       ]
     },
@@ -1598,19 +1598,19 @@
         },
         {
           "label": "26.09 중",
-          "val": 77174
+          "val": 77270
         },
         {
           "label": "26.09 말",
-          "val": 84406
+          "val": 84458
         },
         {
           "label": "26.10 중",
-          "val": 83679
+          "val": 81763
         },
         {
           "label": "26.10 말",
-          "val": 80007
+          "val": 80805
         },
         {
           "label": "26.11 중",
@@ -1618,11 +1618,11 @@
         },
         {
           "label": "26.11 말",
-          "val": 60495
+          "val": 59866
         },
         {
           "label": "26.12 현재",
-          "val": 47347
+          "val": 48123
         }
       ]
     }
@@ -1631,14 +1631,14 @@
     {
       "id": "fx_rate",
       "usDisplay": "105.5pt",
-      "usNum": 105.49,
-      "usChange": "▼ 0.13%",
+      "usNum": 105.51,
+      "usChange": "▼ 0.12%",
       "usDir": "down",
-      "krDisplay": "1,325.9원",
-      "krNum": 1325.91,
-      "krChange": "▲ 8.8원",
-      "krDir": "up",
-      "gapText": "원/달러 1,325.9원 · DXY 105.5pt"
+      "krDisplay": "1,323.7원",
+      "krNum": 1323.7,
+      "krChange": "▼ 2.2원",
+      "krDir": "down",
+      "gapText": "원/달러 1,323.7원 · DXY 105.5pt"
     },
     {
       "id": "policy_rate",
