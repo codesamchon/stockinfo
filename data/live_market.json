@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-13T15:22:47.528358+09:00",
-  "updatedLabel": "2026년 12월 13일 15:22 기준",
-  "usdKrw": 1323.7,
+  "updatedAt": "2026-12-14T07:10:08.060377+09:00",
+  "updatedLabel": "2026년 12월 14일 7:10 기준",
+  "usdKrw": 1324.97,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -443,8 +443,8 @@
       "koName": "사우디 아람코",
       "ticker": "2222.SR",
       "country": "SA",
-      "marketCapB": 1733.99,
-      "changePct": 0.6,
+      "marketCapB": 1721.09,
+      "changePct": -0.52,
       "sector": "에너지·석유화학"
     },
     {
@@ -553,7 +553,7 @@
       "koName": "삼성전자",
       "ticker": "005930.KS",
       "country": "KR",
-      "marketCapB": 792.78,
+      "marketCapB": 792.02,
       "changePct": -3.96,
       "sector": "메모리·종합반도체·모바일"
     },
@@ -573,7 +573,7 @@
       "koName": "SK하이닉스",
       "ticker": "000660.KS",
       "country": "KR",
-      "marketCapB": 637.54,
+      "marketCapB": 636.93,
       "changePct": -5.84,
       "sector": "AI HBM 메모리 반도체"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 9076.6
+      "marketCapB": 9244.5
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": -0.79,
-      "marketCapB": 7200.4
+      "marketCapB": 7143.5
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 1.06,
-      "marketCapB": 5745.2
+      "marketCapB": 5806.1
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.77,
-      "marketCapB": 7570.6
+      "marketCapB": 7704.6
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.04,
-      "marketCapB": 7121.4
+      "marketCapB": 7118.6
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.83,
-      "marketCapB": 3825.4
+      "marketCapB": 3857.2
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": -0.69,
-      "marketCapB": 4434.5
+      "marketCapB": 4403.9
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": -4.82,
-      "marketCapB": 1991.2
+      "marketCapB": 1895.2
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": -2.63,
-      "marketCapB": 1361.7
+      "marketCapB": 1325.9
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.44,
-      "marketCapB": 1517.9
+      "marketCapB": 1524.6
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.22,
-      "marketCapB": 1294.1
+      "marketCapB": 1296.9
     }
   ],
   "kospi200Sectors": [
@@ -1598,19 +1598,19 @@
         },
         {
           "label": "26.09 중",
-          "val": 77270
+          "val": 76838
         },
         {
           "label": "26.09 말",
-          "val": 84458
+          "val": 83503
         },
         {
           "label": "26.10 중",
-          "val": 81763
+          "val": 83095
         },
         {
           "label": "26.10 말",
-          "val": 80805
+          "val": 81268
         },
         {
           "label": "26.11 중",
@@ -1618,11 +1618,11 @@
         },
         {
           "label": "26.11 말",
-          "val": 59866
+          "val": 59321
         },
         {
           "label": "26.12 현재",
-          "val": 48538
+          "val": 47719
         }
       ]
     }
@@ -1634,11 +1634,91 @@
       "usNum": 105.49,
       "usChange": "▼ 0.13%",
       "usDir": "down",
-      "krDisplay": "1,323.7원",
-      "krNum": 1323.7,
-      "krChange": "▼ 2.2원",
+      "krDisplay": "1,325.0원",
+      "krNum": 1324.97,
+      "krChange": "▼ 0.9원",
       "krDir": "down",
-      "gapText": "원/달러 1,323.7원 · DXY 105.5pt"
+      "gapText": "원/달러 1,325.0원 · DXY 105.5pt"
+    },
+    {
+      "id": "policy_rate",
+      "krDisplay": "3.25%",
+      "krNum": 3.25,
+      "krPeriod": "금통위 기준금리",
+      "krChange": "▲ 0.25%p",
+      "krDir": "up"
+    },
+    {
+      "id": "bond_2y",
+      "krDisplay": "3.66%",
+      "krNum": 3.66,
+      "krChange": "▼ 6bp",
+      "krDir": "down",
+      "krPeriod": "국고채 2년 (12.11)"
+    },
+    {
+      "id": "bond_10y",
+      "krDisplay": "3.64%",
+      "krNum": 3.64,
+      "krChange": "▼ 9bp",
+      "krDir": "down",
+      "krPeriod": "국고채 10년 (12.11)"
+    },
+    {
+      "id": "yield_spread",
+      "krDisplay": "-2bp",
+      "krNum": -0.02,
+      "krPeriod": "장단기 금리 역전",
+      "krChange": "▼ 3bp",
+      "krDir": "down"
+    },
+    {
+      "id": "cpi",
+      "krDisplay": "2.7%",
+      "krNum": 2.7,
+      "krChange": "▼ 0.1%p",
+      "krDir": "down",
+      "krPeriod": "2026.11월 전년동월비"
+    },
+    {
+      "id": "core_cpi",
+      "krDisplay": "2.9%",
+      "krNum": 2.9,
+      "krChange": "▲ 0.1%p",
+      "krDir": "up",
+      "krPeriod": "2026.11월 농산물·석유류 제외"
+    },
+    {
+      "id": "ppi",
+      "krDisplay": "7.2%",
+      "krNum": 7.2,
+      "krChange": "▼ 0.4%p",
+      "krDir": "down",
+      "krPeriod": "2026.10월 전년동월비"
+    },
+    {
+      "id": "unemployment",
+      "krDisplay": "2.5%",
+      "krNum": 2.5,
+      "krChange": "▼ 0.1%p",
+      "krDir": "down",
+      "krPeriod": "2026.10월 계절조정"
+    },
+    {
+      "id": "employment_rate",
+      "krDisplay": "62.8%",
+      "krNum": 62.8,
+      "krChange": "▼ 0.1%p",
+      "krDir": "down",
+      "krPeriod": "2026.10월 15세 이상 (계절조정)"
+    },
+    {
+      "id": "real_gdp",
+      "krDisplay": "1.1%",
+      "krNum": 1.1,
+      "krChange": "▲ 0.5%p",
+      "krDir": "up",
+      "krPeriod": "2026년 3분기 전기비 (연율환산 4.5%)"
     }
   ]
 }
