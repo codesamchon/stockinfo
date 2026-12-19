@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-20T03:16:39.950336+09:00",
-  "updatedLabel": "2026년 12월 20일 3:16 기준",
+  "updatedAt": "2026-12-20T06:38:22.334298+09:00",
+  "updatedLabel": "2026년 12월 20일 6:38 기준",
   "usdKrw": 1347.0,
   "marketIndices": [
     {
@@ -704,7 +704,7 @@
       "ticker": "KO",
       "country": "US",
       "marketCapB": 401.71,
-      "changePct": -0.06,
+      "changePct": -0.07,
       "sector": "음료·필수소비재"
     },
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 14315.0
+      "marketCapB": 14777.4
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 7981.1
+      "marketCapB": 8068.1
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 6878.3
+      "marketCapB": 7015.9
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 9917.4
+      "marketCapB": 10173.3
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 7043.2
+      "marketCapB": 7010.8
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4612.8
+      "marketCapB": 4698.1
     },
     {
       "id": "consumer_staples",
@@ -1038,11 +1038,11 @@
           "id": "cocacola",
           "ticker": "KO",
           "marketCapB": 401.71,
-          "changePct": -0.06
+          "changePct": -0.07
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4551.4
+      "marketCapB": 4593.3
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2253.4
+      "marketCapB": 2295.8
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1449.6
+      "marketCapB": 1454.4
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1688.1
+      "marketCapB": 1691.5
     },
     {
       "id": "materials",
@@ -1141,8 +1141,8 @@
           "changePct": 1.33
         }
       ],
-      "changePct": 1.01,
-      "marketCapB": 1390.3
+      "changePct": 0.91,
+      "marketCapB": 1403.0
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 46723
+          "val": 47190
         }
       ]
     }
