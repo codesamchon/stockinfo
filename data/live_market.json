@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-19T16:45:41.818888+09:00",
-  "updatedLabel": "2026년 12월 19일 16:45 기준",
+  "updatedAt": "2026-12-19T23:01:39.171725+09:00",
+  "updatedLabel": "2026년 12월 19일 23:01 기준",
   "usdKrw": 1347.0,
   "marketIndices": [
     {
@@ -523,7 +523,7 @@
       "koName": "마이크론 테크놀로지",
       "ticker": "MU",
       "country": "US",
-      "marketCapB": 915.18,
+      "marketCapB": 911.73,
       "changePct": 1.65,
       "sector": "AI 메모리 반도체"
     },
@@ -704,7 +704,7 @@
       "ticker": "KO",
       "country": "US",
       "marketCapB": 401.71,
-      "changePct": -0.06,
+      "changePct": -0.07,
       "sector": "음료·필수소비재"
     },
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 13433.2
+      "marketCapB": 13867.1
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 7809.9
+      "marketCapB": 7895.0
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 6611.2
+      "marketCapB": 6743.4
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 9424.8
+      "marketCapB": 9668.0
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 7108.4
+      "marketCapB": 7075.7
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4446.7
+      "marketCapB": 4529.0
     },
     {
       "id": "consumer_staples",
@@ -1038,11 +1038,11 @@
           "id": "cocacola",
           "ticker": "KO",
           "marketCapB": 401.71,
-          "changePct": -0.06
+          "changePct": -0.07
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4468.8
+      "marketCapB": 4509.9
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2171.0
+      "marketCapB": 2211.8
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1440.0
+      "marketCapB": 1444.8
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1681.3
+      "marketCapB": 1684.7
     },
     {
       "id": "materials",
@@ -1141,8 +1141,8 @@
           "changePct": 1.33
         }
       ],
-      "changePct": 1.01,
-      "marketCapB": 1364.0
+      "changePct": 0.91,
+      "marketCapB": 1376.4
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 47067
+          "val": 47295
         }
       ]
     }
