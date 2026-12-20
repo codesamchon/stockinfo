@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-20T21:48:21.244181+09:00",
-  "updatedLabel": "2026년 12월 20일 21:48 기준",
-  "usdKrw": 1347.0,
+  "updatedAt": "2026-12-21T02:42:18.538339+09:00",
+  "updatedLabel": "2026년 12월 21일 2:42 기준",
+  "usdKrw": 1344.02,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -563,7 +563,7 @@
       "koName": "삼성전자",
       "ticker": "005930.KS",
       "country": "KR",
-      "marketCapB": 771.69,
+      "marketCapB": 773.4,
       "changePct": -0.67,
       "sector": "메모리·종합반도체·모바일"
     },
@@ -573,7 +573,7 @@
       "koName": "SK하이닉스",
       "ticker": "000660.KS",
       "country": "KR",
-      "marketCapB": 642.26,
+      "marketCapB": 643.68,
       "changePct": 0.0,
       "sector": "AI HBM 메모리 반도체"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 16256.0
+      "marketCapB": 16781.1
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 8334.8
+      "marketCapB": 8425.6
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 7445.3
+      "marketCapB": 7594.2
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 10981.2
+      "marketCapB": 11264.5
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 6914.5
+      "marketCapB": 6882.7
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4963.7
+      "marketCapB": 5055.5
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4721.2
+      "marketCapB": 4764.6
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2427.8
+      "marketCapB": 2473.4
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1468.8
+      "marketCapB": 1473.6
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1701.7
+      "marketCapB": 1705.1
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 1.01,
-      "marketCapB": 1446.0
+      "marketCapB": 1460.6
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 46440
+          "val": 46826
         }
       ]
     }
@@ -1634,11 +1634,11 @@
       "usNum": 106.44,
       "usChange": "▲ 0.45%",
       "usDir": "up",
-      "krDisplay": "1,347.0원",
-      "krNum": 1347.0,
-      "krChange": "▲ 8.2원",
+      "krDisplay": "1,344.0원",
+      "krNum": 1344.02,
+      "krChange": "▲ 5.2원",
       "krDir": "up",
-      "gapText": "원/달러 1,347.0원 · DXY 106.4pt"
+      "gapText": "원/달러 1,344.0원 · DXY 106.4pt"
     },
     {
       "id": "policy_rate",
