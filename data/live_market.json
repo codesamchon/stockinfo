@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-20T09:48:29.770360+09:00",
-  "updatedLabel": "2026년 12월 20일 9:48 기준",
+  "updatedAt": "2026-12-20T15:07:59.728032+09:00",
+  "updatedLabel": "2026년 12월 20일 15:07 기준",
   "usdKrw": 1347.0,
   "marketIndices": [
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 15254.7
+      "marketCapB": 15747.4
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 8156.0
+      "marketCapB": 8244.9
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 7156.2
+      "marketCapB": 7299.3
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 10435.8
+      "marketCapB": 10705.0
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 6978.6
+      "marketCapB": 6946.5
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4785.0
+      "marketCapB": 4873.5
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4635.6
+      "marketCapB": 4678.2
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2339.0
+      "marketCapB": 2383.0
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1459.2
+      "marketCapB": 1464.0
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1694.9
+      "marketCapB": 1698.3
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 1.01,
-      "marketCapB": 1417.2
+      "marketCapB": 1431.5
     }
   ],
   "kospi200Sectors": [
@@ -1508,7 +1508,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 5.38
+          "val": 5.45
         }
       ]
     },
@@ -1565,7 +1565,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 81.25
+          "val": 80.69
         }
       ]
     },
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 46960
+          "val": 46523
         }
       ]
     }
@@ -1630,15 +1630,15 @@
   "macroIndicators": [
     {
       "id": "fx_rate",
-      "usDisplay": "106.3pt",
-      "usNum": 106.29,
-      "usChange": "▲ 0.30%",
+      "usDisplay": "106.4pt",
+      "usNum": 106.44,
+      "usChange": "▲ 0.45%",
       "usDir": "up",
       "krDisplay": "1,347.0원",
       "krNum": 1347.0,
       "krChange": "▲ 8.2원",
       "krDir": "up",
-      "gapText": "원/달러 1,347.0원 · DXY 106.3pt"
+      "gapText": "원/달러 1,347.0원 · DXY 106.4pt"
     },
     {
       "id": "policy_rate",
