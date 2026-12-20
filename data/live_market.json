@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-20T15:07:59.728032+09:00",
-  "updatedLabel": "2026년 12월 20일 15:07 기준",
+  "updatedAt": "2026-12-20T21:48:21.244181+09:00",
+  "updatedLabel": "2026년 12월 20일 21:48 기준",
   "usdKrw": 1347.0,
   "marketIndices": [
     {
@@ -473,8 +473,8 @@
       "koName": "사우디 아람코",
       "ticker": "2222.SR",
       "country": "SA",
-      "marketCapB": 1679.81,
-      "changePct": 0.54,
+      "marketCapB": 1686.26,
+      "changePct": 0.38,
       "sector": "에너지·석유화학"
     },
     {
@@ -783,7 +783,7 @@
       "koName": "차이나모바일",
       "ticker": "600941.SS",
       "country": "CN",
-      "marketCapB": 334.35,
+      "marketCapB": 334.73,
       "changePct": 0.35,
       "sector": "통신·클라우드 인프라"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 15747.4
+      "marketCapB": 16256.0
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 8244.9
+      "marketCapB": 8334.8
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 7299.3
+      "marketCapB": 7445.3
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 10705.0
+      "marketCapB": 10981.2
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 6946.5
+      "marketCapB": 6914.5
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4873.5
+      "marketCapB": 4963.7
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4678.2
+      "marketCapB": 4721.2
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2383.0
+      "marketCapB": 2427.8
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1464.0
+      "marketCapB": 1468.8
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1698.3
+      "marketCapB": 1701.7
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 1.01,
-      "marketCapB": 1431.5
+      "marketCapB": 1446.0
     }
   ],
   "kospi200Sectors": [
@@ -1598,19 +1598,19 @@
         },
         {
           "label": "26.09 중",
-          "val": 81234
+          "val": 81143
         },
         {
           "label": "26.10 초",
-          "val": 86480
+          "val": 85787
         },
         {
           "label": "26.10 중",
-          "val": 81854
+          "val": 82941
         },
         {
           "label": "26.11 초",
-          "val": 77345
+          "val": 80405
         },
         {
           "label": "26.11 중",
@@ -1618,11 +1618,11 @@
         },
         {
           "label": "26.12 초",
-          "val": 45358
+          "val": 43018
         },
         {
           "label": "26.12 현재",
-          "val": 46523
+          "val": 46440
         }
       ]
     }
