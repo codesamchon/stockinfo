@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-20T06:38:22.334298+09:00",
-  "updatedLabel": "2026년 12월 20일 6:38 기준",
+  "updatedAt": "2026-12-20T09:48:29.770360+09:00",
+  "updatedLabel": "2026년 12월 20일 9:48 기준",
   "usdKrw": 1347.0,
   "marketIndices": [
     {
@@ -653,7 +653,7 @@
       "koName": "중국공상은행",
       "ticker": "601398.SS",
       "country": "CN",
-      "marketCapB": 463.68,
+      "marketCapB": 463.46,
       "changePct": 0.46,
       "sector": "국유 상업은행"
     },
@@ -673,7 +673,7 @@
       "koName": "중국건설은행",
       "ticker": "601939.SS",
       "country": "CN",
-      "marketCapB": 450.27,
+      "marketCapB": 450.06,
       "changePct": 1.32,
       "sector": "국유 상업은행"
     },
@@ -683,7 +683,7 @@
       "koName": "창신메모리(CXMT)",
       "ticker": "688825.SS",
       "country": "CN",
-      "marketCapB": 418.61,
+      "marketCapB": 418.42,
       "changePct": 2.63,
       "sector": "DRAM 메모리 반도체"
     },
@@ -704,7 +704,7 @@
       "ticker": "KO",
       "country": "US",
       "marketCapB": 401.71,
-      "changePct": -0.07,
+      "changePct": -0.06,
       "sector": "음료·필수소비재"
     },
     {
@@ -733,7 +733,7 @@
       "koName": "중국농업은행",
       "ticker": "601288.SS",
       "country": "CN",
-      "marketCapB": 384.91,
+      "marketCapB": 384.73,
       "changePct": 0.82,
       "sector": "국유 상업은행"
     },
@@ -763,7 +763,7 @@
       "koName": "페트로차이나",
       "ticker": "601857.SS",
       "country": "CN",
-      "marketCapB": 336.29,
+      "marketCapB": 336.14,
       "changePct": 2.07,
       "sector": "천연가스·석유 에너지"
     },
@@ -783,7 +783,7 @@
       "koName": "차이나모바일",
       "ticker": "600941.SS",
       "country": "CN",
-      "marketCapB": 334.51,
+      "marketCapB": 334.35,
       "changePct": 0.35,
       "sector": "통신·클라우드 인프라"
     },
@@ -803,7 +803,7 @@
       "koName": "중국은행",
       "ticker": "601988.SS",
       "country": "CN",
-      "marketCapB": 328.44,
+      "marketCapB": 328.28,
       "changePct": 1.03,
       "sector": "국유 외환·상업은행"
     },
@@ -843,7 +843,7 @@
       "koName": "귀주모태주",
       "ticker": "600519.SS",
       "country": "CN",
-      "marketCapB": 282.5,
+      "marketCapB": 282.37,
       "changePct": 0.29,
       "sector": "프리미엄 주류·필수소비재"
     },
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 14777.4
+      "marketCapB": 15254.7
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 8068.1
+      "marketCapB": 8156.0
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 7015.9
+      "marketCapB": 7156.2
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 10173.3
+      "marketCapB": 10435.8
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 7010.8
+      "marketCapB": 6978.6
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 4698.1
+      "marketCapB": 4785.0
     },
     {
       "id": "consumer_staples",
@@ -1038,11 +1038,11 @@
           "id": "cocacola",
           "ticker": "KO",
           "marketCapB": 401.71,
-          "changePct": -0.07
+          "changePct": -0.06
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4593.3
+      "marketCapB": 4635.6
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2295.8
+      "marketCapB": 2339.0
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1454.4
+      "marketCapB": 1459.2
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1691.5
+      "marketCapB": 1694.9
     },
     {
       "id": "materials",
@@ -1141,8 +1141,8 @@
           "changePct": 1.33
         }
       ],
-      "changePct": 0.91,
-      "marketCapB": 1403.0
+      "changePct": 1.01,
+      "marketCapB": 1417.2
     }
   ],
   "kospi200Sectors": [
@@ -1574,27 +1574,27 @@
       "history": [
         {
           "label": "26.06 중",
-          "val": 63541
+          "val": 64240
         },
         {
           "label": "26.07 초",
-          "val": 63088
+          "val": 63548
         },
         {
           "label": "26.07 중",
-          "val": 64691
+          "val": 65230
         },
         {
           "label": "26.08 초",
-          "val": 64056
+          "val": 64598
         },
         {
           "label": "26.08 중",
-          "val": 69266
+          "val": 73033
         },
         {
           "label": "26.09 초",
-          "val": 81272
+          "val": 79672
         },
         {
           "label": "26.09 중",
@@ -1614,7 +1614,7 @@
         },
         {
           "label": "26.11 중",
-          "val": 62987
+          "val": 61902
         },
         {
           "label": "26.12 초",
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 47190
+          "val": 46960
         }
       ]
     }
