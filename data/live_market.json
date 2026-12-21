@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-21T09:40:42.769047+09:00",
-  "updatedLabel": "2026년 12월 21일 9:40 기준",
-  "usdKrw": 1340.06,
+  "updatedAt": "2026-12-21T16:08:19.007456+09:00",
+  "updatedLabel": "2026년 12월 21일 16:08 기준",
+  "usdKrw": 1332.73,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -187,9 +187,9 @@
     },
     {
       "id": "idx_kospi",
-      "price": 5198.81,
-      "changePts": 48.33,
-      "changePct": 0.94,
+      "price": 5290.34,
+      "changePts": 139.86,
+      "changePct": 2.72,
       "history": [
         {
           "label": "26.06 말",
@@ -241,15 +241,15 @@
         },
         {
           "label": "26.12 현재",
-          "val": 5198.81
+          "val": 5290.34
         }
       ]
     },
     {
       "id": "idx_kosdaq",
-      "price": 762.4,
-      "changePts": 15.48,
-      "changePct": 2.07,
+      "price": 759.19,
+      "changePts": 12.27,
+      "changePct": 1.64,
       "history": [
         {
           "label": "26.06 말",
@@ -301,7 +301,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 762.4
+          "val": 759.19
         }
       ]
     },
@@ -538,6 +538,16 @@
       "sector": "AI GPU·CPU 반도체"
     },
     {
+      "id": "samsung",
+      "name": "Samsung",
+      "koName": "삼성전자",
+      "ticker": "005930.KS",
+      "country": "KR",
+      "marketCapB": 814.61,
+      "changePct": 4.27,
+      "sector": "메모리·종합반도체·모바일"
+    },
+    {
       "id": "jpmorgan",
       "name": "J.P.Morgan",
       "koName": "JP모건 체이스",
@@ -558,23 +568,13 @@
       "sector": "글로벌 결제 네트워크"
     },
     {
-      "id": "samsung",
-      "name": "Samsung",
-      "koName": "삼성전자",
-      "ticker": "005930.KS",
-      "country": "KR",
-      "marketCapB": 781.36,
-      "changePct": 0.56,
-      "sector": "메모리·종합반도체·모바일"
-    },
-    {
       "id": "skhynix",
       "name": "SK hynix",
       "koName": "SK하이닉스",
       "ticker": "000660.KS",
       "country": "KR",
-      "marketCapB": 644.53,
-      "changePct": -0.24,
+      "marketCapB": 662.92,
+      "changePct": 2.04,
       "sector": "AI HBM 메모리 반도체"
     },
     {
@@ -648,16 +648,6 @@
       "sector": "AI 데이터 의사결정 SW"
     },
     {
-      "id": "icbc",
-      "name": "ICBC",
-      "koName": "중국공상은행",
-      "ticker": "601398.SS",
-      "country": "CN",
-      "marketCapB": 463.81,
-      "changePct": 0.46,
-      "sector": "국유 상업은행"
-    },
-    {
       "id": "costco",
       "name": "Costco",
       "koName": "코스트코",
@@ -668,13 +658,23 @@
       "sector": "회원제 창고형 유통"
     },
     {
+      "id": "icbc",
+      "name": "ICBC",
+      "koName": "중국공상은행",
+      "ticker": "601398.SS",
+      "country": "CN",
+      "marketCapB": 457.97,
+      "changePct": -0.92,
+      "sector": "국유 상업은행"
+    },
+    {
       "id": "ccb",
       "name": "CCB",
       "koName": "중국건설은행",
       "ticker": "601939.SS",
       "country": "CN",
-      "marketCapB": 450.4,
-      "changePct": 1.32,
+      "marketCapB": 445.33,
+      "changePct": -0.95,
       "sector": "국유 상업은행"
     },
     {
@@ -683,8 +683,8 @@
       "koName": "창신메모리(CXMT)",
       "ticker": "688825.SS",
       "country": "CN",
-      "marketCapB": 418.74,
-      "changePct": 2.63,
+      "marketCapB": 409.93,
+      "changePct": -1.87,
       "sector": "DRAM 메모리 반도체"
     },
     {
@@ -698,6 +698,16 @@
       "sector": "생활용품·필수소비재"
     },
     {
+      "id": "tencent",
+      "name": "Tencent",
+      "koName": "텐센트",
+      "ticker": "0700.HK",
+      "country": "CN",
+      "marketCapB": 402.46,
+      "changePct": 2.7,
+      "sector": "게임·메신저·AI 클라우드"
+    },
+    {
       "id": "cocacola",
       "name": "Coca-Cola",
       "koName": "코카콜라",
@@ -706,16 +716,6 @@
       "marketCapB": 401.71,
       "changePct": -0.06,
       "sector": "음료·필수소비재"
-    },
-    {
-      "id": "tencent",
-      "name": "Tencent",
-      "koName": "텐센트",
-      "ticker": "0700.HK",
-      "country": "CN",
-      "marketCapB": 391.89,
-      "changePct": -0.29,
-      "sector": "게임·메신저·AI 클라우드"
     },
     {
       "id": "chevron",
@@ -733,8 +733,8 @@
       "koName": "중국농업은행",
       "ticker": "601288.SS",
       "country": "CN",
-      "marketCapB": 385.02,
-      "changePct": 0.82,
+      "marketCapB": 380.85,
+      "changePct": -0.95,
       "sector": "국유 상업은행"
     },
     {
@@ -764,8 +764,18 @@
       "ticker": "601857.SS",
       "country": "CN",
       "marketCapB": 336.39,
-      "changePct": 2.07,
+      "changePct": 0.16,
       "sector": "천연가스·석유 에너지"
+    },
+    {
+      "id": "chinamobile",
+      "name": "China Mobile",
+      "koName": "차이나모바일",
+      "ticker": "600941.SS",
+      "country": "CN",
+      "marketCapB": 335.92,
+      "changePct": 0.39,
+      "sector": "통신·클라우드 인프라"
     },
     {
       "id": "merck",
@@ -776,16 +786,6 @@
       "marketCapB": 335.32,
       "changePct": -1.66,
       "sector": "제약·면역항암"
-    },
-    {
-      "id": "chinamobile",
-      "name": "China Mobile",
-      "koName": "차이나모바일",
-      "ticker": "600941.SS",
-      "country": "CN",
-      "marketCapB": 334.98,
-      "changePct": 0.35,
-      "sector": "통신·클라우드 인프라"
     },
     {
       "id": "homedepot",
@@ -803,8 +803,8 @@
       "koName": "중국은행",
       "ticker": "601988.SS",
       "country": "CN",
-      "marketCapB": 328.53,
-      "changePct": 1.03,
+      "marketCapB": 324.21,
+      "changePct": -0.88,
       "sector": "국유 외환·상업은행"
     },
     {
@@ -838,16 +838,6 @@
       "sector": "헬스케어·의료보험"
     },
     {
-      "id": "moutai",
-      "name": "Kweichow Moutai",
-      "koName": "귀주모태주",
-      "ticker": "600519.SS",
-      "country": "CN",
-      "marketCapB": 282.58,
-      "changePct": 0.29,
-      "sector": "프리미엄 주류·필수소비재"
-    },
-    {
       "id": "pmi",
       "name": "Philip Morris",
       "koName": "필립모리스 인터내셔널",
@@ -866,6 +856,16 @@
       "marketCapB": 281.06,
       "changePct": -0.59,
       "sector": "전문의약품·바이오"
+    },
+    {
+      "id": "moutai",
+      "name": "Kweichow Moutai",
+      "koName": "귀주모태주",
+      "ticker": "600519.SS",
+      "country": "CN",
+      "marketCapB": 280.42,
+      "changePct": -1.06,
+      "sector": "프리미엄 주류·필수소비재"
     }
   ],
   "sp500Sectors": [
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 3.23,
-      "marketCapB": 17882.6
+      "marketCapB": 18460.2
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.09,
-      "marketCapB": 8610.2
+      "marketCapB": 8704.1
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 2.0,
-      "marketCapB": 7901.0
+      "marketCapB": 8059.0
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 2.58,
-      "marketCapB": 11853.2
+      "marketCapB": 12159.0
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": -0.46,
-      "marketCapB": 6819.5
+      "marketCapB": 6788.1
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 1.85,
-      "marketCapB": 5244.3
+      "marketCapB": 5341.3
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.92,
-      "marketCapB": 4852.6
+      "marketCapB": 4897.2
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 1.88,
-      "marketCapB": 2567.3
+      "marketCapB": 2615.6
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.33,
-      "marketCapB": 1483.4
+      "marketCapB": 1488.3
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 0.2,
-      "marketCapB": 1711.9
+      "marketCapB": 1715.3
     },
     {
       "id": "materials",
@@ -1142,257 +1142,257 @@
         }
       ],
       "changePct": 1.01,
-      "marketCapB": 1490.3
+      "marketCapB": 1505.4
     }
   ],
   "kospi200Sectors": [
     {
       "id": "kr_it",
-      "marketCapJo": 2054.2,
-      "changePct": 0.24,
+      "marketCapJo": 2115.2,
+      "changePct": 3.23,
       "top3": [
         {
           "id": "kr_samsung",
           "ticker": "005930.KS",
-          "marketCapJo": 1047.07,
-          "changePct": 0.56
+          "marketCapJo": 1085.65,
+          "changePct": 4.27
         },
         {
           "id": "kr_skhynix",
           "ticker": "000660.KS",
-          "marketCapJo": 863.71,
-          "changePct": -0.24
+          "marketCapJo": 883.5,
+          "changePct": 2.04
         },
         {
           "id": "kr_semco",
           "ticker": "009150.KS",
-          "marketCapJo": 73.95,
-          "changePct": 1.23
+          "marketCapJo": 74.54,
+          "changePct": 2.15
         }
       ]
     },
     {
       "id": "kr_industrials",
-      "marketCapJo": 298.5,
-      "changePct": 2.32,
+      "marketCapJo": 306.6,
+      "changePct": 5.32,
       "top3": [
         {
           "id": "kr_hanwhaaero",
           "ticker": "012450.KS",
-          "marketCapJo": 32.85,
-          "changePct": 1.59
+          "marketCapJo": 35.94,
+          "changePct": 11.16
         },
         {
           "id": "kr_hdhhi",
           "ticker": "329180.KS",
-          "marketCapJo": 29.07,
+          "marketCapJo": 29.02,
           "changePct": 0.55
         },
         {
           "id": "kr_doosanenerbility",
           "ticker": "034020.KS",
-          "marketCapJo": 33.76,
-          "changePct": 4.56
+          "marketCapJo": 33.31,
+          "changePct": 3.17
         }
       ]
     },
     {
       "id": "kr_financials",
-      "marketCapJo": 290.2,
-      "changePct": 1.24,
+      "marketCapJo": 291.4,
+      "changePct": 1.64,
       "top3": [
         {
           "id": "kr_kbfg",
           "ticker": "105560.KS",
-          "marketCapJo": 49.59,
-          "changePct": 1.67
+          "marketCapJo": 49.66,
+          "changePct": 1.82
         },
         {
           "id": "kr_shinhan",
           "ticker": "055550.KS",
-          "marketCapJo": 38.75,
-          "changePct": 1.33
+          "marketCapJo": 38.7,
+          "changePct": 1.21
         },
         {
           "id": "kr_meritz",
           "ticker": "138040.KS",
-          "marketCapJo": 21.17,
-          "changePct": 0.08
+          "marketCapJo": 21.59,
+          "changePct": 1.98
         }
       ]
     },
     {
       "id": "kr_energy_chem",
-      "marketCapJo": 226.2,
-      "changePct": 1.41,
+      "marketCapJo": 223.5,
+      "changePct": 0.18,
       "top3": [
         {
           "id": "kr_lges",
           "ticker": "373220.KS",
-          "marketCapJo": 84.01,
-          "changePct": 1.84
+          "marketCapJo": 82.48,
+          "changePct": 0.0
         },
         {
           "id": "kr_samsungsdi",
           "ticker": "006400.KS",
-          "marketCapJo": 36.54,
-          "changePct": 0.64
+          "marketCapJo": 36.35,
+          "changePct": 0.0
         },
         {
           "id": "kr_skinnovation",
           "ticker": "096770.KS",
-          "marketCapJo": 15.69,
-          "changePct": 0.87
+          "marketCapJo": 15.79,
+          "changePct": 1.52
         }
       ]
     },
     {
       "id": "kr_consumer_disc",
-      "marketCapJo": 235.1,
-      "changePct": 7.0,
+      "marketCapJo": 243.9,
+      "changePct": 11.09,
       "top3": [
         {
           "id": "kr_hyundai",
           "ticker": "005380.KS",
-          "marketCapJo": 59.62,
-          "changePct": 7.52
+          "marketCapJo": 63.99,
+          "changePct": 15.41
         },
         {
           "id": "kr_kia",
           "ticker": "000270.KS",
-          "marketCapJo": 39.55,
-          "changePct": 5.19
+          "marketCapJo": 40.29,
+          "changePct": 7.17
         },
         {
           "id": "kr_mobis",
           "ticker": "012330.KS",
-          "marketCapJo": 39.97,
-          "changePct": 8.01
+          "marketCapJo": 40.02,
+          "changePct": 8.13
         }
       ]
     },
     {
       "id": "kr_healthcare",
-      "marketCapJo": 158.4,
-      "changePct": -0.47,
+      "marketCapJo": 157.1,
+      "changePct": -1.26,
       "top3": [
         {
           "id": "kr_sambaf",
           "ticker": "207940.KS",
-          "marketCapJo": 66.58,
-          "changePct": -0.44
+          "marketCapJo": 66.33,
+          "changePct": -0.8
         },
         {
           "id": "kr_celltrion",
           "ticker": "068270.KS",
-          "marketCapJo": 48.75,
-          "changePct": -0.71
+          "marketCapJo": 48.05,
+          "changePct": -2.13
         },
         {
           "id": "kr_yuhan",
           "ticker": "000100.KS",
-          "marketCapJo": 5.57,
-          "changePct": 1.2
+          "marketCapJo": 5.54,
+          "changePct": 0.67
         }
       ]
     },
     {
       "id": "kr_comm",
-      "marketCapJo": 68.1,
-      "changePct": 2.65,
+      "marketCapJo": 68.3,
+      "changePct": 2.82,
       "top3": [
         {
           "id": "kr_naver",
           "ticker": "035420.KS",
-          "marketCapJo": 24.66,
-          "changePct": 2.98
+          "marketCapJo": 24.88,
+          "changePct": 3.91
         },
         {
           "id": "kr_krafton",
           "ticker": "259960.KS",
-          "marketCapJo": 8.98,
-          "changePct": 1.08
+          "marketCapJo": 8.71,
+          "changePct": -2.0
         },
         {
           "id": "kr_kakao",
           "ticker": "035720.KS",
-          "marketCapJo": 13.36,
-          "changePct": 3.08
+          "marketCapJo": 13.49,
+          "changePct": 3.93
         }
       ]
     },
     {
       "id": "kr_materials",
-      "marketCapJo": 87.6,
-      "changePct": 1.97,
+      "marketCapJo": 86.1,
+      "changePct": 0.21,
       "top3": [
         {
           "id": "kr_posco",
           "ticker": "005490.KS",
-          "marketCapJo": 22.07,
-          "changePct": 1.64
+          "marketCapJo": 21.71,
+          "changePct": 0.18
         },
         {
           "id": "kr_koreazinc",
           "ticker": "010130.KS",
-          "marketCapJo": 20.81,
-          "changePct": 2.05
+          "marketCapJo": 20.41,
+          "changePct": 0.1
         },
         {
           "id": "kr_lgchem",
           "ticker": "051910.KS",
-          "marketCapJo": 19.27,
-          "changePct": 2.25
+          "marketCapJo": 18.92,
+          "changePct": 0.37
         }
       ]
     },
     {
       "id": "kr_staples",
-      "marketCapJo": 66.2,
-      "changePct": -1.22,
+      "marketCapJo": 66.1,
+      "changePct": -1.31,
       "top3": [
         {
           "id": "kr_ktng",
           "ticker": "033780.KS",
-          "marketCapJo": 16.63,
-          "changePct": -0.74
+          "marketCapJo": 16.62,
+          "changePct": -0.81
         },
         {
           "id": "kr_samyang",
           "ticker": "003230.KS",
-          "marketCapJo": 8.5,
-          "changePct": -0.88
+          "marketCapJo": 8.42,
+          "changePct": -1.76
         },
         {
           "id": "kr_amore",
           "ticker": "090430.KS",
-          "marketCapJo": 7.8,
-          "changePct": -2.63
+          "marketCapJo": 7.86,
+          "changePct": -1.9
         }
       ]
     },
     {
       "id": "kr_utilities",
-      "marketCapJo": 26.5,
-      "changePct": 2.62,
+      "marketCapJo": 26.6,
+      "changePct": 3.08,
       "top3": [
         {
           "id": "kr_kepco",
           "ticker": "015760.KS",
-          "marketCapJo": 17.3,
-          "changePct": 3.06
+          "marketCapJo": 17.37,
+          "changePct": 3.44
         },
         {
           "id": "kr_kogas",
           "ticker": "036460.KS",
-          "marketCapJo": 3.28,
-          "changePct": 1.28
+          "marketCapJo": 3.33,
+          "changePct": 3.0
         },
         {
           "id": "kr_kepcokps",
           "ticker": "051600.KS",
-          "marketCapJo": 1.66,
-          "changePct": 0.68
+          "marketCapJo": 1.64,
+          "changePct": -0.54
         }
       ]
     }
@@ -1451,7 +1451,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 3701
+          "val": 3670
         }
       ]
     },
@@ -1508,7 +1508,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 5.49
+          "val": 5.51
         }
       ]
     },
@@ -1565,7 +1565,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 81.23
+          "val": 80.62
         }
       ]
     },
@@ -1597,20 +1597,20 @@
           "val": 79824
         },
         {
-          "label": "26.09 중",
-          "val": 81143
+          "label": "26.09 말",
+          "val": 86603
         },
         {
           "label": "26.10 초",
-          "val": 85787
+          "val": 85558
         },
         {
-          "label": "26.10 중",
-          "val": 82941
+          "label": "26.10 말",
+          "val": 84012
         },
         {
           "label": "26.11 초",
-          "val": 80405
+          "val": 75942
         },
         {
           "label": "26.11 중",
@@ -1618,11 +1618,11 @@
         },
         {
           "label": "26.12 초",
-          "val": 43018
+          "val": 46409
         },
         {
           "label": "26.12 현재",
-          "val": 46147
+          "val": 45798
         }
       ]
     }
@@ -1631,14 +1631,14 @@
     {
       "id": "fx_rate",
       "usDisplay": "106.3pt",
-      "usNum": 106.29,
-      "usChange": "▼ 0.14%",
+      "usNum": 106.3,
+      "usChange": "▼ 0.03%",
       "usDir": "down",
-      "krDisplay": "1,340.1원",
-      "krNum": 1340.06,
-      "krChange": "▲ 1.3원",
-      "krDir": "up",
-      "gapText": "원/달러 1,340.1원 · DXY 106.3pt"
+      "krDisplay": "1,332.7원",
+      "krNum": 1332.73,
+      "krChange": "▼ 6.1원",
+      "krDir": "down",
+      "gapText": "원/달러 1,332.7원 · DXY 106.3pt"
     },
     {
       "id": "policy_rate",
