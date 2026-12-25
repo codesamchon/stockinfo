@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-25T05:35:42.390340+09:00",
-  "updatedLabel": "2026년 12월 25일 5:35 기준",
-  "usdKrw": 1332.94,
+  "updatedAt": "2026-12-25T09:42:06.786932+09:00",
+  "updatedLabel": "2026년 12월 25일 9:42 기준",
+  "usdKrw": 1333.07,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -553,7 +553,7 @@
       "koName": "삼성전자",
       "ticker": "005930.KS",
       "country": "KR",
-      "marketCapB": 806.59,
+      "marketCapB": 806.51,
       "changePct": 1.71,
       "sector": "메모리·종합반도체·모바일"
     },
@@ -583,7 +583,7 @@
       "koName": "SK하이닉스",
       "ticker": "000660.KS",
       "country": "KR",
-      "marketCapB": 623.05,
+      "marketCapB": 622.99,
       "changePct": -0.17,
       "sector": "AI HBM 메모리 반도체"
     },
@@ -653,7 +653,7 @@
       "koName": "중국공상은행",
       "ticker": "601398.SS",
       "country": "CN",
-      "marketCapB": 468.91,
+      "marketCapB": 470.51,
       "changePct": 0.0,
       "sector": "국유 상업은행"
     },
@@ -673,7 +673,7 @@
       "koName": "중국건설은행",
       "ticker": "601939.SS",
       "country": "CN",
-      "marketCapB": 452.15,
+      "marketCapB": 453.69,
       "changePct": -0.85,
       "sector": "국유 상업은행"
     },
@@ -683,8 +683,8 @@
       "koName": "텐센트",
       "ticker": "0700.HK",
       "country": "CN",
-      "marketCapB": 412.55,
-      "changePct": -0.44,
+      "marketCapB": 412.2,
+      "changePct": -0.5,
       "sector": "게임·메신저·AI 클라우드"
     },
     {
@@ -723,8 +723,8 @@
       "koName": "중국농업은행",
       "ticker": "601288.SS",
       "country": "CN",
-      "marketCapB": 392.67,
-      "changePct": -0.0,
+      "marketCapB": 394.0,
+      "changePct": 0.0,
       "sector": "국유 상업은행"
     },
     {
@@ -733,7 +733,7 @@
       "koName": "창신메모리(CXMT)",
       "ticker": "688825.SS",
       "country": "CN",
-      "marketCapB": 378.39,
+      "marketCapB": 379.68,
       "changePct": 1.03,
       "sector": "DRAM 메모리 반도체"
     },
@@ -773,7 +773,7 @@
       "koName": "페트로차이나",
       "ticker": "601857.SS",
       "country": "CN",
-      "marketCapB": 341.15,
+      "marketCapB": 342.31,
       "changePct": -2.27,
       "sector": "천연가스·석유 에너지"
     },
@@ -783,7 +783,7 @@
       "koName": "차이나모바일",
       "ticker": "600941.SS",
       "country": "CN",
-      "marketCapB": 337.25,
+      "marketCapB": 338.4,
       "changePct": -1.09,
       "sector": "통신·클라우드 인프라"
     },
@@ -803,8 +803,8 @@
       "koName": "중국은행",
       "ticker": "601988.SS",
       "country": "CN",
-      "marketCapB": 330.3,
-      "changePct": -0.0,
+      "marketCapB": 331.43,
+      "changePct": 0.0,
       "sector": "국유 외환·상업은행"
     },
     {
@@ -863,7 +863,7 @@
       "koName": "귀주모태주",
       "ticker": "600519.SS",
       "country": "CN",
-      "marketCapB": 284.37,
+      "marketCapB": 285.34,
       "changePct": -0.47,
       "sector": "프리미엄 주류·필수소비재"
     }
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 0.25,
-      "marketCapB": 17042.0
+      "marketCapB": 17084.6
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.04,
-      "marketCapB": 9042.0
+      "marketCapB": 9136.0
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 0.52,
-      "marketCapB": 8200.7
+      "marketCapB": 8243.3
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.21,
-      "marketCapB": 13436.6
+      "marketCapB": 13599.2
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.78,
-      "marketCapB": 7179.5
+      "marketCapB": 7235.5
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.39,
-      "marketCapB": 5537.6
+      "marketCapB": 5559.2
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.61,
-      "marketCapB": 4850.5
+      "marketCapB": 4880.1
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 0.88,
-      "marketCapB": 2856.2
+      "marketCapB": 2881.3
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.6,
-      "marketCapB": 1569.8
+      "marketCapB": 1579.2
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 1.19,
-      "marketCapB": 1769.3
+      "marketCapB": 1790.4
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.85,
-      "marketCapB": 1544.7
+      "marketCapB": 1557.8
     }
   ],
   "kospi200Sectors": [
@@ -1574,27 +1574,27 @@
       "history": [
         {
           "label": "26.06 말",
-          "val": 60995
+          "val": 59722
         },
         {
           "label": "26.07 초",
-          "val": 63193
+          "val": 64127
         },
         {
           "label": "26.07 말",
-          "val": 64098
+          "val": 64312
         },
         {
           "label": "26.08 초",
-          "val": 64845
+          "val": 63911
         },
         {
           "label": "26.08 말",
-          "val": 78964
+          "val": 78565
         },
         {
           "label": "26.09 초",
-          "val": 78439
+          "val": 78260
         },
         {
           "label": "26.09 말",
@@ -1614,7 +1614,7 @@
         },
         {
           "label": "26.11 말",
-          "val": 61211
+          "val": 59748
         },
         {
           "label": "26.12 초",
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 48316
+          "val": 49264
         }
       ]
     }
@@ -1634,11 +1634,11 @@
       "usNum": 106.06,
       "usChange": "▼ 0.19%",
       "usDir": "down",
-      "krDisplay": "1,332.9원",
-      "krNum": 1332.94,
-      "krChange": "▼ 3.4원",
+      "krDisplay": "1,333.1원",
+      "krNum": 1333.07,
+      "krChange": "▼ 3.2원",
       "krDir": "down",
-      "gapText": "원/달러 1,332.9원 · DXY 106.1pt"
+      "gapText": "원/달러 1,333.1원 · DXY 106.1pt"
     },
     {
       "id": "policy_rate",
