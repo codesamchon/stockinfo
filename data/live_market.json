@@ -1,9 +1,9 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-25T16:36:08.486525+09:00",
-  "updatedLabel": "2026년 12월 25일 16:36 기준",
-  "usdKrw": 1338.03,
+  "updatedAt": "2026-12-26T00:10:03.791268+09:00",
+  "updatedLabel": "2026년 12월 26일 0:10 기준",
+  "usdKrw": 1342.14,
   "marketIndices": [
     {
       "id": "idx_sp500",
@@ -313,27 +313,27 @@
       "history": [
         {
           "label": "26.06 말",
-          "val": 18.63
+          "val": 18.89
         },
         {
-          "label": "26.07 초",
-          "val": 15.03
+          "label": "26.07 중",
+          "val": 17.16
         },
         {
           "label": "26.07 말",
-          "val": 18.67
+          "val": 18.21
         },
         {
-          "label": "26.08 초",
-          "val": 15.46
+          "label": "26.08 중",
+          "val": 15.28
         },
         {
           "label": "26.08 말",
-          "val": 15.45
+          "val": 15.21
         },
         {
           "label": "26.09 초",
-          "val": 16.46
+          "val": 17.84
         },
         {
           "label": "26.09 말",
@@ -353,7 +353,7 @@
         },
         {
           "label": "26.11 말",
-          "val": 26.36
+          "val": 28.29
         },
         {
           "label": "26.12 초",
@@ -553,7 +553,7 @@
       "koName": "삼성전자",
       "ticker": "005930.KS",
       "country": "KR",
-      "marketCapB": 803.52,
+      "marketCapB": 801.06,
       "changePct": 1.71,
       "sector": "메모리·종합반도체·모바일"
     },
@@ -578,16 +578,6 @@
       "sector": "에너지·석유가스"
     },
     {
-      "id": "skhynix",
-      "name": "SK hynix",
-      "koName": "SK하이닉스",
-      "ticker": "000660.KS",
-      "country": "KR",
-      "marketCapB": 620.68,
-      "changePct": -0.17,
-      "sector": "AI HBM 메모리 반도체"
-    },
-    {
       "id": "jnj",
       "name": "Johnson & Johnson",
       "koName": "존슨앤드존슨",
@@ -596,6 +586,16 @@
       "marketCapB": 620.51,
       "changePct": 0.42,
       "sector": "제약·의료기기"
+    },
+    {
+      "id": "skhynix",
+      "name": "SK hynix",
+      "koName": "SK하이닉스",
+      "ticker": "000660.KS",
+      "country": "KR",
+      "marketCapB": 618.78,
+      "changePct": -0.17,
+      "sector": "AI HBM 메모리 반도체"
     },
     {
       "id": "mastercard",
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 0.25,
-      "marketCapB": 17127.3
+      "marketCapB": 17170.1
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.04,
-      "marketCapB": 9231.0
+      "marketCapB": 9327.0
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 0.52,
-      "marketCapB": 8286.2
+      "marketCapB": 8329.3
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.21,
-      "marketCapB": 13763.8
+      "marketCapB": 13930.3
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.78,
-      "marketCapB": 7291.9
+      "marketCapB": 7348.8
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.39,
-      "marketCapB": 5580.9
+      "marketCapB": 5602.7
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.61,
-      "marketCapB": 4909.9
+      "marketCapB": 4939.9
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 0.88,
-      "marketCapB": 2906.7
+      "marketCapB": 2932.3
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.6,
-      "marketCapB": 1588.7
+      "marketCapB": 1598.2
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 1.19,
-      "marketCapB": 1811.7
+      "marketCapB": 1833.3
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.85,
-      "marketCapB": 1571.0
+      "marketCapB": 1584.4
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 49606
+          "val": 49277
         }
       ]
     }
@@ -1634,11 +1634,11 @@
       "usNum": 106.06,
       "usChange": "▼ 0.19%",
       "usDir": "down",
-      "krDisplay": "1,338.0원",
-      "krNum": 1338.03,
-      "krChange": "▲ 1.8원",
+      "krDisplay": "1,342.1원",
+      "krNum": 1342.14,
+      "krChange": "▲ 5.9원",
       "krDir": "up",
-      "gapText": "원/달러 1,338.0원 · DXY 106.1pt"
+      "gapText": "원/달러 1,342.1원 · DXY 106.1pt"
     },
     {
       "id": "policy_rate",
