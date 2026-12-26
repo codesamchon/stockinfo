@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-26T16:11:41.024397+09:00",
-  "updatedLabel": "2026년 12월 26일 16:11 기준",
+  "updatedAt": "2026-12-26T23:25:24.017265+09:00",
+  "updatedLabel": "2026년 12월 26일 23:25 기준",
   "usdKrw": 1332.78,
   "marketIndices": [
     {
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 0.25,
-      "marketCapB": 17299.1
+      "marketCapB": 17342.3
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.04,
-      "marketCapB": 9621.0
+      "marketCapB": 9721.1
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 0.52,
-      "marketCapB": 8459.9
+      "marketCapB": 8503.9
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.21,
-      "marketCapB": 14442.2
+      "marketCapB": 14617.0
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.78,
-      "marketCapB": 7522.1
+      "marketCapB": 7580.8
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.39,
-      "marketCapB": 5668.5
+      "marketCapB": 5690.6
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.61,
-      "marketCapB": 5030.8
+      "marketCapB": 5061.5
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 0.88,
-      "marketCapB": 3010.4
+      "marketCapB": 3036.9
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.6,
-      "marketCapB": 1627.1
+      "marketCapB": 1636.9
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 1.19,
-      "marketCapB": 1899.5
+      "marketCapB": 1922.1
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.85,
-      "marketCapB": 1625.2
+      "marketCapB": 1639.0
     }
   ],
   "kospi200Sectors": [
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 48971
+          "val": 49335
         }
       ]
     }
