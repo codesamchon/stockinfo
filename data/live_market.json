@@ -1,8 +1,8 @@
 {
   "isBootstrap": false,
   "dynamicTop50": true,
-  "updatedAt": "2026-12-27T07:44:43.803601+09:00",
-  "updatedLabel": "2026년 12월 27일 7:44 기준",
+  "updatedAt": "2026-12-27T11:27:52.226924+09:00",
+  "updatedLabel": "2026년 12월 27일 11:27 기준",
   "usdKrw": 1332.78,
   "marketIndices": [
     {
@@ -653,7 +653,7 @@
       "koName": "중국공상은행",
       "ticker": "601398.SS",
       "country": "CN",
-      "marketCapB": 477.44,
+      "marketCapB": 477.32,
       "changePct": 1.47,
       "sector": "국유 상업은행"
     },
@@ -673,7 +673,7 @@
       "koName": "중국건설은행",
       "ticker": "601939.SS",
       "country": "CN",
-      "marketCapB": 457.99,
+      "marketCapB": 457.88,
       "changePct": 0.77,
       "sector": "국유 상업은행"
     },
@@ -723,7 +723,7 @@
       "koName": "중국농업은행",
       "ticker": "601288.SS",
       "country": "CN",
-      "marketCapB": 402.38,
+      "marketCapB": 402.28,
       "changePct": 1.99,
       "sector": "국유 상업은행"
     },
@@ -743,7 +743,7 @@
       "koName": "창신메모리(CXMT)",
       "ticker": "688825.SS",
       "country": "CN",
-      "marketCapB": 375.32,
+      "marketCapB": 375.22,
       "changePct": -0.8,
       "sector": "DRAM 메모리 반도체"
     },
@@ -763,7 +763,7 @@
       "koName": "페트로차이나",
       "ticker": "601857.SS",
       "country": "CN",
-      "marketCapB": 346.42,
+      "marketCapB": 346.33,
       "changePct": 0.96,
       "sector": "천연가스·석유 에너지"
     },
@@ -783,7 +783,7 @@
       "koName": "차이나모바일",
       "ticker": "600941.SS",
       "country": "CN",
-      "marketCapB": 339.64,
+      "marketCapB": 339.55,
       "changePct": 0.53,
       "sector": "통신·클라우드 인프라"
     },
@@ -793,7 +793,7 @@
       "koName": "중국은행",
       "ticker": "601988.SS",
       "country": "CN",
-      "marketCapB": 336.25,
+      "marketCapB": 336.16,
       "changePct": 1.31,
       "sector": "국유 외환·상업은행"
     },
@@ -863,7 +863,7 @@
       "koName": "귀주모태주",
       "ticker": "600519.SS",
       "country": "CN",
-      "marketCapB": 286.23,
+      "marketCapB": 286.16,
       "changePct": 0.5,
       "sector": "프리미엄 주류·필수소비재"
     }
@@ -892,7 +892,7 @@
         }
       ],
       "changePct": 0.25,
-      "marketCapB": 17429.2
+      "marketCapB": 17472.8
     },
     {
       "id": "financials",
@@ -917,7 +917,7 @@
         }
       ],
       "changePct": 1.04,
-      "marketCapB": 9924.4
+      "marketCapB": 10027.6
     },
     {
       "id": "consumer_disc",
@@ -942,7 +942,7 @@
         }
       ],
       "changePct": 0.52,
-      "marketCapB": 8592.6
+      "marketCapB": 8637.3
     },
     {
       "id": "comm_services",
@@ -967,7 +967,7 @@
         }
       ],
       "changePct": 1.21,
-      "marketCapB": 14972.9
+      "marketCapB": 15154.1
     },
     {
       "id": "healthcare",
@@ -992,7 +992,7 @@
         }
       ],
       "changePct": 0.78,
-      "marketCapB": 7699.5
+      "marketCapB": 7759.6
     },
     {
       "id": "industrials",
@@ -1017,7 +1017,7 @@
         }
       ],
       "changePct": 0.39,
-      "marketCapB": 5735.1
+      "marketCapB": 5757.5
     },
     {
       "id": "consumer_staples",
@@ -1042,7 +1042,7 @@
         }
       ],
       "changePct": 0.61,
-      "marketCapB": 5123.5
+      "marketCapB": 5154.8
     },
     {
       "id": "energy",
@@ -1067,7 +1067,7 @@
         }
       ],
       "changePct": 0.88,
-      "marketCapB": 3090.6
+      "marketCapB": 3117.8
     },
     {
       "id": "utilities",
@@ -1092,7 +1092,7 @@
         }
       ],
       "changePct": 0.6,
-      "marketCapB": 1656.6
+      "marketCapB": 1666.5
     },
     {
       "id": "real_estate",
@@ -1117,7 +1117,7 @@
         }
       ],
       "changePct": 1.19,
-      "marketCapB": 1968.1
+      "marketCapB": 1991.5
     },
     {
       "id": "materials",
@@ -1142,7 +1142,7 @@
         }
       ],
       "changePct": 0.85,
-      "marketCapB": 1666.9
+      "marketCapB": 1681.1
     }
   ],
   "kospi200Sectors": [
@@ -1574,27 +1574,27 @@
       "history": [
         {
           "label": "26.06 말",
-          "val": 60016
+          "val": 59940
         },
         {
           "label": "26.07 중",
-          "val": 63802
+          "val": 63758
         },
         {
           "label": "26.07 말",
-          "val": 65340
+          "val": 63725
         },
         {
           "label": "26.08 중",
-          "val": 63552
+          "val": 63402
         },
         {
           "label": "26.08 말",
-          "val": 79027
+          "val": 80258
         },
         {
-          "label": "26.09 초",
-          "val": 76568
+          "label": "26.09 중",
+          "val": 77174
         },
         {
           "label": "26.09 말",
@@ -1614,7 +1614,7 @@
         },
         {
           "label": "26.11 말",
-          "val": 60378
+          "val": 60495
         },
         {
           "label": "26.12 중",
@@ -1622,7 +1622,7 @@
         },
         {
           "label": "26.12 현재",
-          "val": 49163
+          "val": 49158
         }
       ]
     }
